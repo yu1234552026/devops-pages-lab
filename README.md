@@ -6,16 +6,16 @@ This site turns my GitHub activity into a published page. Every release is built
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🔎 Created PR #17 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/17#pullrequestreview-6068576458)
-2. 🎉 Created a new branch validation/pip-audit-failure in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/tree/validation/pip-audit-failure)
-3. 📝 Committed to fix/pin-requirements-pip-audit in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/commit/bb61354e6d364e1271aa89e71af8cbbe62df5664)
-4. 📝 Committed to main in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/commit/fcfc0f280f974267269782477d0595aa330349b1)
-5. 🗣 Commented on a review of PR #18 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/18#pullrequestreviewcomment-4682627759)
-6. 🗣 Commented on a review of PR #18 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/18#pullrequestreviewcomment-4682628461)
-7. 🗣 Commented on a review of PR #17 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/17#pullrequestreviewcomment-4682402443)
-8. 🗣 Commented on a review of PR #17 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/17#pullrequestreviewcomment-4682402432)
-9. 🔀 Merged PR #18 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/18)
-10. ❌ Closed issue #15 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/15)
+1. 🔎 Created PR #26 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/26#pullrequestreview-6163262653)
+2. 🗣 Commented on PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/23#issuecomment-7365963033)
+3. 🔎 Created PR #21 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/21#pullrequestreview-6163064746)
+4. 🗣 Commented on PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/23#issuecomment-7366022205)
+5. ❌ Closed issue #22 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/22)
+6. 🔀 Merged PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/23)
+7. 🗣 Commented on PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/23#issuecomment-7365947887)
+8. 🔎 Dismissed review for PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/23#pullrequestreview-6162876088)
+9. 🗣 Commented on PR #23 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/issues/23#issuecomment-7365828644)
+10. 🔎 Created PR #25 in [hambur0427/a10-leakguard](https://github.com/hambur0427/a10-leakguard/pull/25#pullrequestreview-6162853745)
 <!--END_SECTION:activity-->
 
 ## Release safety
